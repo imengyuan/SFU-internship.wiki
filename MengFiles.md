@@ -2,9 +2,9 @@
 
 ## Figure files
 These are original files of all my figures for the manuscript. There might be overlaps with files from other folders...But it's easier for me to start from here.
-```python
+```shell
 ├── Bark RNASeq manuscript0924.docx #very immature draft
-├── Bark RNASeq tables&figures0924.docx
+├── Bark RNASeq tables&figures0924.docx #tables&figures
 ├── C2 F1-UP DE based results
 ├── DE overall heatmaps
 ├── edgR results for making graphs
