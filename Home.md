@@ -7,7 +7,7 @@ Below is an one-level tree view of the files in ```quant```, following ```#``` i
 
 The other pages include:
 * Annotation: BlastKoala inputs & trinotate report
-* edgeR.11730.dir:edgeR & GOseq
+* edgeR.11730.dir: edgeR & GOseq
 * F1_rep1: Filtering TPM in RSEM.isoforms.results
 * MengFiles: Results for the manuscript
 * ptr:  All heatmap resources
