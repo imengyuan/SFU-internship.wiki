@@ -6,7 +6,7 @@ All of my original files and results files are in ```/home/meng/quant```, softwa
 Below is an one-level tree view of the files in ```quant```, following ```#``` is the explanation of the file or folder. Check other pages in the right sidebar or links below to see detailed explanation of some folders.
 
 The other pages include:
-* [Annotation](https://github.com/imengyuan/SFU-internship/wiki/Annotation): BlastKoala inputs & trinotate report
+* [Annotation: BlastKoala inputs & trinotate report](https://github.com/imengyuan/SFU-internship/wiki/Annotation)
 * [edgeR.11730.dir: edgeR & GOseq](https://github.com/imengyuan/SFU-internship/wiki/edgeR.11730.dir)
 * [F1_rep1: Filtering TPM in RSEM.isoforms.results](https://github.com/imengyuan/SFU-internship/wiki/F1_rep1)
 * [MengFiles: Results for the manuscript](https://github.com/imengyuan/SFU-internship/wiki/MengFiles)
