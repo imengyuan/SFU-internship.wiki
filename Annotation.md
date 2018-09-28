@@ -1,1 +1,1 @@
-Annotation: BlastKoala inputs & trinotate report
+# Annotation: BlastKoala inputs & Trinotate report
