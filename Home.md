@@ -3,7 +3,17 @@
 All of my original files and results files are in ```/home/meng/quant```, softwares like Trinity are in ```/home/meng/Downloads```.  
 
 
-Below is an one-level tree view of the files in ```quant```, following ```#``` is the explanation of the file or folder. Check other pages in the right sidebar to see detailed explanation of some folders.
+Below is an one-level tree view of the files in ```quant```, following ```#``` is the explanation of the file or folder. Check other pages in the right sidebar or links below to see detailed explanation of some folders.
+
+The other pages include:
+* Annotation: BlastKoala inputs & trinotate report
+* edgeR.11730.dir:edgeR & GOseq
+* F1_rep1: Filtering TPM in RSEM.isoforms.results
+* MengFiles: Results for the manuscript
+* ptr:  All heatmap resources
+* REVIGO
+* venn: venn source & result file
+
 ```shell
 ├── Annotation #annotation-related files, including blastkoala, trinotate report etc.
 ├── edgeR.11730.dir #edgeR files, GOseq files, from C1 to C5, and all pairwise comparisons.
@@ -42,15 +52,3 @@ Below is an one-level tree view of the files in ```quant```, following ```#``` i
 ├── trans.isoform.TPM.not_cross_norm.TMM_info.txt
 └── venn #all files&results for Venn diagram
 ```
-
-The other pages include:
-* Annotation: BlastKoala inputs & trinotate report
-* edgeR.11730.dir:edgeR & GOseq
-* F1_rep1: Filtering TPM in RSEM.isoforms.results
-* MengFiles: Results for the manuscript
-* ptr:  All heatmap resources
-* REVIGO
-* venn: venn source & result file
-
-
-
