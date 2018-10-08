@@ -36,3 +36,42 @@
 └── transcript.TPM_larger_than_9.0.list
 
 ```
+
+
+
+filter_tpm.py 
+```python
+import sys
+f_in = open(sys.argv[1], "r")
+value = float(sys.argv[2])
+lines = f_in.readlines()
+
+number_value = 0
+total = 0
+line_value = []
+
+for line in lines:
+    item = line.rstrip().split("\t")
+    if item[0] == "transcript_id":
+        continue
+    else:
+        tpm = float(item[1])
+        total += 1
+        if tpm > value:
+            number_value += 1
+            line_value.append(line)
+
+
+f_in.close()
+out_file = "transcript.TPM_larger_than_"+str(value)+".list"
+f_out = open(out_file, "w")
+for i in line_value:
+    item = i.rstrip().split("\t")
+    print(item[0], file=f_out)
+f_out.close()
+
+print("Number of total transcripts is ", total)
+print("Number of transcripts with TPM > "+str(value)+" is ", number_value)
+print("Check the result: "+out_file)
+
+```
